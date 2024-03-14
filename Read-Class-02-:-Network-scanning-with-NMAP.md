@@ -18,7 +18,7 @@ Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) are both pr
  TCP is a connection-oriented protocol and it’s used in providing reliable delivery services. Some of the main advantages are the ability to maintain connection between sender and receiver and to ensure data is being all sent and in a particular order.
 UDP, on the other hand, is an unreliable and connectionless protocol. It is mainly used for sending packets with no much concern about the flow and error control. Real time applications, like streaming, use the UDP protocol.
 
-**# Common Ports**
+# **Common ports**
 
 List and describe the ports used for the following:
 Telnet - TCP 23 telnet allows users to connect to port 80 of a website and download the HTML source code to the terminal. 
