@@ -1,25 +1,28 @@
-**# Network scanning with NMAP**
+# **Network scanning with NMAP**
 
 Network scanning is a powerful tool that will help us cybersecurity professionals to map, scan and analyze different networks and which ports are open. Nmap looks like a simple command, but the information that we can retrieve from it can serve us for different purposes like security analysis and network troubleshooting. 
 
 
-# **What is a port? Describe it with an analogy that would help a family member understand.**
+### What is a port? Describe it with an analogy that would help a family member understand.
+
 As an individual with a background in hospitality, I think this analogy fits just perfectly. Imagine a hotel with multiple rooms and facilities, each offering different services to the guests. These different rooms are the ports. 
-What does a port scanner send to a port to check the current status?
+
+### What does a port scanner send to a port to check the current status?
 A port scanner sends a packet of network data to a port to check the current status.
-When a port scanner sends a request to connect, what are the three possible responses? Describe them.
+
+### When a port scanner sends a request to connect, what are the three possible responses? Describe them.
 The 3 possibilities of response are: 
 Open, accepted: the computer is ready to assist you
 Closed, not listening: port is in use or unavailable
 Filtered, dropped, blocked: no response at all
 
-# **What is the difference between TCP and UDP?**
+### What is the difference between TCP and UDP?
 Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) are both protocols of the transport layer.
  TCP is a connection-oriented protocol and it’s used in providing reliable delivery services. Some of the main advantages are the ability to maintain connection between sender and receiver and to ensure data is being all sent and in a particular order.
 UDP, on the other hand, is an unreliable and connectionless protocol. It is mainly used for sending packets with no much concern about the flow and error control. Real time applications, like streaming, use the UDP protocol.
 
 # **Common ports**
-List and describe the ports used for the following:
+### List and describe the ports used for the following:
 
 Telnet - TCP 23 telnet allows users to connect to port 80 of a website and download the HTML source code to the terminal.
  
