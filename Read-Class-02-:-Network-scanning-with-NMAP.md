@@ -19,12 +19,18 @@ Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) are both pr
 UDP, on the other hand, is an unreliable and connectionless protocol. It is mainly used for sending packets with no much concern about the flow and error control. Real time applications, like streaming, use the UDP protocol.
 
 # **Common ports**
-
 List and describe the ports used for the following:
-Telnet - TCP 23 telnet allows users to connect to port 80 of a website and download the HTML source code to the terminal. 
+
+Telnet - TCP 23 telnet allows users to connect to port 80 of a website and download the HTML source code to the terminal.
+ 
 SSH - TCP 22 It manages systems and applications remotely and allows others to use another computer and perform several functions. It is a cryptographic network protocol and uses the client/server model
+
 DNS - TCP and UDP 53 A DNS system consists of two parts: a server and a resolver. The server keeps information about which DNS names correspond to which IP addresses. A Resolver is the software on the DNS client who is asking the server for information.
+
 SMTP - TCP 25 (plaintext) and 587(encrypted) used by mail servers and other [message transfer agents](https://en.wikipedia.org/wiki/Message_transfer_agent) to send and receive mail messages.
+
 HTTP - TCP 80 is an application layer protocol designed to transfer information between networked devices.
+
 HTTPS - TCP 443 and 8443 allow internet users to transmit data via a secure connection encrypted using an SSL/TLS certificate. The most common examples are ports 443 and 8443.RDP
+
 Ping - there is no specific port number associated with ping. Ping is part of the protocol ICMP, located in the network layer so there is no port associated.
