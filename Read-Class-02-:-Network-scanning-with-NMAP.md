@@ -2,10 +2,8 @@
 
 Network scanning is a powerful tool that will help us cybersecurity professionals to map, scan and analyze different networks and which ports are open. Nmap looks like a simple command, but the information that we can retrieve from it can serve us for different purposes like security analysis and network troubleshooting. 
 
-**# Network scanning with NMAP**
 
-[What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques/)
-What is a port? Describe it with an analogy that would help a family member understand.
+# **What is a port? Describe it with an analogy that would help a family member understand.**
 As an individual with a background in hospitality, I think this analogy fits just perfectly. Imagine a hotel with multiple rooms and facilities, each offering different services to the guests. These different rooms are the ports. 
 What does a port scanner send to a port to check the current status?
 A port scanner sends a packet of network data to a port to check the current status.
